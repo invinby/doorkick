@@ -1,5 +1,7 @@
 DoorKick объясняет основы сетей, скриптинга и информационной безопасности на примерах.
 
+**Русский** · [English](README.en.md)
+
 ## Чтение и сборка
 
 [Открыть PDF](DoorKick_Hardcore_BLUE_COMPLETE.pdf) или [читать исходник в Markdown](DoorKick_Hardcore_COMPLETE.md).
